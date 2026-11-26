@@ -1,6 +1,6 @@
 <h1 align="center">Menna Ahmed Ali 👋</h1>
 
-<p align="center"><b>Digital Accounts Manager · Data Analyst · Web Developer · Graphic Designer</b><br>
+<p align="center"><b>Digital Accounts Manager · Data Analyst · Web Developer</b><br>
 Computer & Information Technology student, Luxor, Egypt 🇪🇬</p>
 
 <p align="center">
@@ -17,7 +17,7 @@ Computer & Information Technology student, Luxor, Egypt 🇪🇬</p>
 
 I turn raw data into clear, visual stories. I completed a competitive Spanish Data Analysis Scholarship, working on real-world datasets (Amazon, Netflix, Adidas) and building interactive dashboards in Power BI and Excel. My project ranked **Top 4 across Luxor Governorate (2024)**.
 
-Beyond data, I design and build responsive websites and create brand visuals: logos, menus, social media and CV designs. Today I work as a **Digital Accounts Manager**, coordinating content, visuals and publishing plans while keeping each brand consistent.
+Beyond data, I design and build responsive websites. Today I work as a **Digital Accounts Manager**, coordinating content, visuals and publishing plans while keeping each brand consistent.
 
 ## What I do
 
@@ -25,7 +25,6 @@ Beyond data, I design and build responsive websites and create brand visuals: lo
 |---|---|
 | 📊 **Data Analysis** | Data cleaning, dashboards and insights with Power BI and Excel |
 | 💻 **Web Design & Development** | HTML, CSS, JavaScript, Bootstrap, responsive websites |
-| 🎨 **Graphic Design** | Social media, restaurant and cafe menus, CV and brand visuals |
 | 📱 **Digital Account Management** | Content, publishing plans and brand presence |
 
 ## Tech stack
