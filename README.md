@@ -8,7 +8,7 @@ Computer & Information Technology student, Luxor, Egypt 🇪🇬</p>
 <a href="https://www.linkedin.com/in/menna-ahmed-ali-5407593a8">LinkedIn</a> ·
 <a href="https://www.instagram.com/eng_menna_ahmed">Instagram</a> ·
 <a href="https://wa.me/201055968197">WhatsApp</a> ·
-<a href="mailto:menna17ahmed172006@gmail.com">Email</a>
+<a href="mailto:menna7ahmed172006@gmail.com">Email</a>
 </p>
 
 ---
@@ -21,7 +21,7 @@ Beyond data, I design and build responsive websites and create brand visuals: lo
 
 ## What I do
 
-| | |
+| Area | What I do |
 |---|---|
 | 📊 **Data Analysis** | Data cleaning, dashboards and insights with Power BI and Excel |
 | 💻 **Web Design & Development** | HTML, CSS, JavaScript, Bootstrap, responsive websites |
